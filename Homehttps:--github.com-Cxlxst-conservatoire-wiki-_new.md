@@ -1,4 +1,4 @@
-## Plateforme intranet web permettant la gestion de compte adhérents, professeurs et cours
+## Plateforme intranet web
 
 
 ### Contexte
